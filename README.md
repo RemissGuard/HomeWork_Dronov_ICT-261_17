@@ -12,9 +12,7 @@ lab-arrays/
 │   ├── arrays.c
 │   └── main.c
 ├── tests/
-│   ├── test_arrays.c
-│   └── run_tests.sh
-├── Makefile
+│   └── test_arrays.c
 └── README.md
 ~~~
 
