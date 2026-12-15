@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="HomeWork_Dronov_ICT-261_17/HomeWork_Dronov_ICT-261_17.vcxproj" Id="2fe1a0c6-0fb1-4166-aaeb-9a007198bd9b" />
+  <Project Path="tests/tests.vcxproj" Id="f3799ac2-d2c6-46a4-a32b-6f338aecd1f2" />
+</Solution>
