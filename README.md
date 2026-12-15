@@ -6,7 +6,7 @@
 
 ## Структура проекта
 ~~~
-lab-arrays/
+HomeWork_Dronov_ICT-261_17/
 ├── src/
 │   ├── arrays.h
 │   ├── arrays.c
